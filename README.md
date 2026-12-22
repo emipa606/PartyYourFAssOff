@@ -38,4 +38,4 @@ The forced party can ignore certain conditions that would normally prevent a par
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/PartyYourFAssOff?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3656819555) | party, forced
+[![Image](https://img.shields.io/github/v/release/emipa606/PartyYourFAssOff?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3656819555) | forced, party
